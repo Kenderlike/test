@@ -559,6 +559,7 @@
     "6123335682": "x2 T1",
     "315501640": "x4 T1",
     "11117375743": "x2 T1",
+    "71825759088413": "untradable",
     "2669638990": "x1 T1",
     "2513734535": "5",
     "11872179646": "12",
@@ -660,6 +661,7 @@
     "11254154978": "x3 T1",
     "103526268515240": "650",
     "162668203": "x4 T1",
+    "139484096143931": "untradable",
     "6404127119": "untradable",
     "4659634072": "x3 T1",
     "89899263078420": "x2 T1",
@@ -932,6 +934,7 @@
     "11834387858": "x3 T1",
     "305503783": "4",
     "15635568751": "x2 T1",
+    "140351131077947": "untradable",
     "12339327069": "x1 T1",
     "72638846676083": "x4 T1",
     "11834399071": "1",
@@ -991,7 +994,8 @@
     "197879343": "230",
     "5866465099": "x3 T1",
     "85510985265018": "1,250",
-    "3187398132": "23"
+    "3187398132": "23",
+    "125978007268096": "untradable"
   },
   "by_code": {
     "Fragile_G_2023": "x2 T1",
@@ -1553,6 +1557,7 @@
     "Stockings_K_2020": "x2 T1",
     "Fade": "x4 T1",
     "GhostRbx_K_2022": "x2 T1",
+    "EmberbowGold": "untradable",
     "Holly_K_2018": "x1 T1",
     "ToxicK": "5",
     "Gingermint_G": "12",
@@ -1654,6 +1659,7 @@
     "Hunter_K_2022": "x3 T1",
     "SunsetKnife": "650",
     "BluesteelGun": "x4 T1",
+    "EmberbowBronze": "untradable",
     "BronzeIcebreaker": "untradable",
     "DeepSea": "x3 T1",
     "Soda_K_2025": "x2 T1",
@@ -1927,6 +1933,7 @@
     "StickersX_K_2022": "x3 T1",
     "Sidewinder": "4",
     "Snowfall_K_2023": "x2 T1",
+    "EmberbowSilver": "untradable",
     "Heart_K_2023": "x1 T1",
     "Wrapped_K_2024": "x4 T1",
     "Gingerbread_K_2022": "1",
@@ -1987,6 +1994,7 @@
     "Sorry": "230",
     "Ghosts_G_2020": "x3 T1",
     "MortalChroma": "1,250",
-    "SawChroma": "23"
+    "SawChroma": "23",
+    "EmberbowBlue": "untradable"
   }
 }
